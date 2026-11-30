@@ -3378,3 +3378,433 @@ button {
       1fr;
   }
 }
+
+
+/* =========================================================
+   COLLEGE THEME — NAVY / WARM CREAM / CORAL
+   60% Navy   #14213D
+   30% Cream  #F4EDE0
+   10% Coral  #FF6B5B
+========================================================= */
+
+:root {
+  color-scheme: dark;
+
+  --navy: #14213D;
+  --cream: #F4EDE0;
+  --coral: #FF6B5B;
+
+  --bg: var(--navy);
+  --panel: rgba(244, 237, 224, 0.96);
+  --panel-solid: var(--cream);
+  --panel-soft: rgba(244, 237, 224, 0.88);
+
+  --border: rgba(244, 237, 224, 0.16);
+  --border-strong: rgba(244, 237, 224, 0.28);
+
+  --text: var(--cream);
+  --muted: rgba(244, 237, 224, 0.68);
+  --muted-2: rgba(244, 237, 224, 0.42);
+
+  --accent: var(--coral);
+  --accent-2: var(--coral);
+
+  --green: #F4EDE0;
+  --red: var(--coral);
+
+  --shadow: 0 24px 80px rgba(5, 12, 27, 0.30);
+}
+
+html,
+body {
+  background: var(--navy);
+  color: var(--cream);
+}
+
+body {
+  background:
+    radial-gradient(circle at 8% 0%, rgba(244, 237, 224, 0.08), transparent 32%),
+    radial-gradient(circle at 92% 8%, rgba(255, 107, 91, 0.10), transparent 28%),
+    linear-gradient(180deg, #14213D 0%, #101B33 100%);
+}
+
+.app::before {
+  opacity: 0.18;
+  background-image:
+    linear-gradient(rgba(244, 237, 224, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 237, 224, 0.045) 1px, transparent 1px);
+}
+
+.topbar {
+  background: rgba(20, 33, 61, 0.94);
+  border-bottom-color: rgba(244, 237, 224, 0.16);
+  box-shadow: 0 12px 50px rgba(5, 12, 27, 0.22);
+}
+
+.brand-mark {
+  border-color: rgba(255, 107, 91, 0.48);
+  background: linear-gradient(145deg, rgba(255, 107, 91, 0.22), rgba(244, 237, 224, 0.08));
+  box-shadow: inset 0 1px 0 rgba(244, 237, 224, 0.12), 0 8px 30px rgba(255, 107, 91, 0.12);
+}
+
+.brand-mark-core,
+.assistant-avatar,
+.empty-orb,
+.camera-heading-icon {
+  color: var(--coral);
+  text-shadow: 0 0 18px rgba(255, 107, 91, 0.22);
+}
+
+.system-pill,
+.model-pill,
+.topbar-button,
+.message-avatar,
+.heading-icon,
+.camera-heading-icon,
+.camera-size-button,
+.message-count {
+  background: rgba(244, 237, 224, 0.07);
+  border-color: rgba(244, 237, 224, 0.18);
+  color: var(--cream);
+}
+
+.topbar-button:hover,
+.camera-size-button:hover:not(:disabled),
+.message-speak:hover {
+  background: rgba(255, 107, 91, 0.16);
+  border-color: rgba(255, 107, 91, 0.48);
+  color: var(--cream);
+}
+
+.topbar-button.retry {
+  color: var(--coral);
+  border-color: rgba(255, 107, 91, 0.38);
+  background: rgba(255, 107, 91, 0.10);
+}
+
+.workspace {
+  background: rgba(244, 237, 224, 0.14);
+}
+
+.chat-panel,
+.camera-panel {
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.section-heading,
+.camera-heading {
+  border-bottom-color: rgba(20, 33, 61, 0.14);
+}
+
+.section-title,
+.empty-state h2,
+.camera-idle strong {
+  color: var(--navy);
+}
+
+.section-caption,
+.message-count,
+.camera-size-controls > span,
+.camera-stat span,
+.camera-status-chip,
+.empty-state,
+.empty-state p {
+  color: rgba(20, 33, 61, 0.68);
+}
+
+.heading-icon,
+.camera-heading-icon,
+.camera-size-button,
+.message-count {
+  background: rgba(20, 33, 61, 0.06);
+  border-color: rgba(20, 33, 61, 0.14);
+  color: var(--navy);
+}
+
+.chat-scroll::-webkit-scrollbar-thumb,
+.camera-body::-webkit-scrollbar-thumb {
+  background: rgba(20, 33, 61, 0.22);
+}
+
+.message-avatar {
+  background: rgba(20, 33, 61, 0.08);
+  border-color: rgba(20, 33, 61, 0.16);
+  color: var(--navy);
+}
+
+.assistant-avatar {
+  background: rgba(255, 107, 91, 0.12);
+  border-color: rgba(255, 107, 91, 0.34);
+  color: var(--coral);
+}
+
+.user-avatar {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: var(--navy);
+}
+
+.assistant-card {
+  background: rgba(255, 255, 255, 0.48);
+  border-color: rgba(20, 33, 61, 0.12);
+  box-shadow: 0 8px 24px rgba(20, 33, 61, 0.06);
+}
+
+.user-card {
+  background: var(--coral);
+  border-color: rgba(255, 107, 91, 0.65);
+}
+
+.message-meta {
+  color: rgba(20, 33, 61, 0.56);
+}
+
+.user-card .message-meta {
+  color: rgba(20, 33, 61, 0.72);
+}
+
+.message-text {
+  color: var(--navy);
+}
+
+.user-card .message-text {
+  color: var(--navy);
+}
+
+.message-speak {
+  background: rgba(20, 33, 61, 0.07);
+  border-color: rgba(20, 33, 61, 0.14);
+  color: var(--navy);
+}
+
+.message-speak.active {
+  color: var(--cream);
+  background: var(--coral);
+  border-color: var(--coral);
+}
+
+.empty-orb {
+  background: rgba(255, 107, 91, 0.10);
+  border-color: rgba(255, 107, 91, 0.32);
+  box-shadow: 0 0 42px rgba(255, 107, 91, 0.10);
+}
+
+.camera-frame {
+  background: var(--navy);
+  border-color: rgba(20, 33, 61, 0.22);
+  box-shadow: 0 18px 50px rgba(20, 33, 61, 0.18);
+}
+
+.camera-idle {
+  background: radial-gradient(circle at center, #243657, #14213D);
+  color: rgba(244, 237, 224, 0.72);
+}
+
+.camera-idle strong {
+  color: var(--cream);
+}
+
+.camera-idle-orb {
+  color: var(--coral);
+  border-color: rgba(255, 107, 91, 0.35);
+  background: rgba(255, 107, 91, 0.12);
+}
+
+.camera-live-badge {
+  background: rgba(20, 33, 61, 0.88);
+  border-color: rgba(255, 107, 91, 0.52);
+  color: var(--cream);
+}
+
+.camera-live-badge span,
+.system-dot.online {
+  background: var(--coral);
+  box-shadow: 0 0 10px rgba(255, 107, 91, 0.55);
+}
+
+.camera-stat {
+  background: rgba(20, 33, 61, 0.06);
+  border-color: rgba(20, 33, 61, 0.12);
+}
+
+.camera-stat strong {
+  color: var(--navy);
+}
+
+.camera-status-chip {
+  background: rgba(20, 33, 61, 0.06);
+  border-color: rgba(20, 33, 61, 0.12);
+}
+
+.camera-status-chip.active {
+  color: var(--navy);
+  border-color: rgba(255, 107, 91, 0.40);
+  background: rgba(255, 107, 91, 0.10);
+}
+
+.camera-main-button,
+.composer-send,
+.enroll-submit,
+.new-chat-button {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: var(--navy);
+  box-shadow: 0 8px 24px rgba(255, 107, 91, 0.18);
+}
+
+.camera-main-button:hover,
+.composer-send:hover,
+.enroll-submit:hover,
+.new-chat-button:hover {
+  background: #ff8275;
+  border-color: #ff8275;
+  color: var(--navy);
+}
+
+.camera-main-button.stop,
+.composer-stop {
+  background: var(--navy);
+  border-color: rgba(20, 33, 61, 0.28);
+  color: var(--cream);
+}
+
+.camera-enroll-button,
+.camera-size-button,
+.composer-icon,
+.mic-control,
+.history-button,
+.enroll-cancel {
+  background: rgba(20, 33, 61, 0.07);
+  border-color: rgba(20, 33, 61, 0.18);
+  color: var(--navy);
+}
+
+.camera-enroll-button:hover,
+.history-button:hover,
+.enroll-cancel:hover {
+  background: rgba(255, 107, 91, 0.14);
+  border-color: rgba(255, 107, 91, 0.42);
+}
+
+.composer {
+  background: var(--cream);
+  border-top-color: rgba(20, 33, 61, 0.14);
+}
+
+.composer-inner,
+.composer-input,
+.file-bar,
+.enroll-status-box {
+  background: rgba(20, 33, 61, 0.06);
+  border-color: rgba(20, 33, 61, 0.16);
+  color: var(--navy);
+}
+
+.composer-input::placeholder,
+.enroll-input::placeholder {
+  color: rgba(20, 33, 61, 0.48);
+}
+
+.composer-hint,
+.file-details span,
+.file-ready,
+.enroll-kicker,
+.enroll-label {
+  color: rgba(20, 33, 61, 0.62);
+}
+
+.file-icon,
+.file-remove {
+  color: var(--coral);
+}
+
+.voice-status {
+  background: var(--navy);
+  border-color: rgba(255, 107, 91, 0.44);
+  color: var(--cream);
+}
+
+.voice-pulse {
+  background: var(--coral);
+  box-shadow: 0 0 12px rgba(255, 107, 91, 0.6);
+}
+
+.modal-backdrop {
+  background: rgba(8, 15, 29, 0.76);
+}
+
+.enroll-modal,
+.history-panel {
+  background: var(--cream);
+  border-color: rgba(20, 33, 61, 0.18);
+  color: var(--navy);
+  box-shadow: 0 24px 80px rgba(5, 12, 27, 0.34);
+}
+
+.enroll-header h2,
+.history-item-title,
+.current-chat-title {
+  color: var(--navy);
+}
+
+.enroll-header p,
+.history-item-date,
+.history-count {
+  color: rgba(20, 33, 61, 0.62);
+}
+
+.enroll-visual {
+  background: rgba(20, 33, 61, 0.07);
+  border-color: rgba(20, 33, 61, 0.14);
+}
+
+.scan-ring {
+  border-color: rgba(255, 107, 91, 0.38);
+}
+
+.scan-face {
+  color: var(--coral);
+}
+
+.enroll-input {
+  background: rgba(20, 33, 61, 0.06);
+  border-color: rgba(20, 33, 61, 0.18);
+  color: var(--navy);
+}
+
+.modal-close,
+.file-remove,
+.history-delete {
+  background: rgba(20, 33, 61, 0.07);
+  border-color: rgba(20, 33, 61, 0.16);
+  color: var(--navy);
+}
+
+.history-item {
+  border-bottom-color: rgba(20, 33, 61, 0.12);
+}
+
+.history-open {
+  color: var(--navy);
+}
+
+.history-delete:hover,
+.file-remove:hover {
+  background: rgba(255, 107, 91, 0.14);
+  border-color: rgba(255, 107, 91, 0.42);
+  color: var(--coral);
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .chat-panel,
+  .camera-panel {
+    background: var(--cream);
+  }
+}
