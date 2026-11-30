@@ -3808,3 +3808,175 @@ input:focus-visible {
     background: var(--cream);
   }
 }
+
+
+/* =========================================================
+   SMOOTH COLOR BLENDING — SOFTER SURFACES & AMBIENT DEPTH
+========================================================= */
+
+:root {
+  --navy-deep: #101A30;
+  --navy-soft: #1B2D4D;
+  --cream-soft: #EAE1D2;
+  --coral-soft: #F47F72;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 12% 18%, rgba(244, 237, 224, 0.11), transparent 38%),
+    radial-gradient(ellipse at 88% 24%, rgba(255, 107, 91, 0.12), transparent 34%),
+    radial-gradient(ellipse at 52% 100%, rgba(48, 69, 104, 0.28), transparent 48%),
+    linear-gradient(145deg, var(--navy-deep) 0%, var(--navy) 48%, #182744 100%);
+  background-attachment: fixed;
+}
+
+.app {
+  background:
+    linear-gradient(135deg, rgba(244, 237, 224, 0.018), transparent 42%),
+    transparent;
+}
+
+.app::before {
+  opacity: 0.12;
+  background-image:
+    linear-gradient(rgba(244, 237, 224, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 237, 224, 0.05) 1px, transparent 1px);
+}
+
+.topbar {
+  background: linear-gradient(110deg, rgba(16, 26, 48, 0.88), rgba(20, 33, 61, 0.82));
+  border-bottom-color: rgba(244, 237, 224, 0.12);
+  backdrop-filter: blur(24px) saturate(125%);
+  -webkit-backdrop-filter: blur(24px) saturate(125%);
+}
+
+.workspace {
+  background: linear-gradient(135deg, rgba(244, 237, 224, 0.12), rgba(255, 107, 91, 0.035));
+}
+
+.chat-panel,
+.camera-panel {
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(255, 255, 255, 0.46), transparent 52%),
+    linear-gradient(145deg, rgba(248, 243, 233, 0.98), rgba(234, 225, 210, 0.97));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.76),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.24),
+    0 18px 54px rgba(5, 12, 27, 0.12);
+}
+
+.section-heading,
+.camera-heading {
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0.34), rgba(234, 225, 210, 0.22));
+  border-bottom-color: rgba(20, 33, 61, 0.10);
+}
+
+.assistant-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.78), rgba(244, 237, 224, 0.88));
+  border-color: rgba(20, 33, 61, 0.10);
+  box-shadow: 0 8px 24px rgba(20, 33, 61, 0.055);
+}
+
+.user-card {
+  background: linear-gradient(135deg, #FF887A 0%, var(--coral) 58%, #F36E61 100%);
+  border-color: rgba(255, 255, 255, 0.24);
+  box-shadow: 0 8px 22px rgba(201, 79, 69, 0.14);
+}
+
+.composer {
+  background: linear-gradient(105deg, rgba(248, 243, 233, 0.98), rgba(234, 225, 210, 0.98));
+  border-top-color: rgba(20, 33, 61, 0.10);
+}
+
+.composer-inner {
+  background: linear-gradient(120deg, rgba(20, 33, 61, 0.055), rgba(20, 33, 61, 0.085));
+  border-color: rgba(20, 33, 61, 0.13);
+  box-shadow: inset 0 1px 2px rgba(20, 33, 61, 0.035);
+}
+
+.camera-frame {
+  background: linear-gradient(145deg, var(--navy-soft), var(--navy-deep));
+  border-color: rgba(255, 107, 91, 0.24);
+  box-shadow:
+    0 18px 50px rgba(20, 33, 61, 0.20),
+    0 0 0 1px rgba(244, 237, 224, 0.06);
+}
+
+.camera-idle {
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(255, 107, 91, 0.13), transparent 52%),
+    linear-gradient(145deg, #243756, var(--navy-deep));
+}
+
+.camera-main-button,
+.composer-send,
+.enroll-submit,
+.new-chat-button {
+  background: linear-gradient(135deg, #FF887A, var(--coral) 62%, #F36E61);
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 8px 22px rgba(255, 107, 91, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.camera-main-button:hover,
+.composer-send:hover,
+.enroll-submit:hover,
+.new-chat-button:hover {
+  background: linear-gradient(135deg, #FF9689, #FF7669);
+  box-shadow: 0 10px 28px rgba(255, 107, 91, 0.25);
+  filter: saturate(1.04);
+  transform: translateY(-1px);
+}
+
+.enroll-modal,
+.history-panel {
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(255, 107, 91, 0.07), transparent 42%),
+    linear-gradient(145deg, #F8F3E9, var(--cream-soft));
+  border-color: rgba(20, 33, 61, 0.13);
+  box-shadow:
+    0 24px 80px rgba(5, 12, 27, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.brand-mark {
+  background: linear-gradient(145deg, rgba(255, 107, 91, 0.22), rgba(244, 237, 224, 0.11));
+}
+
+.topbar-button,
+.camera-size-button,
+.camera-enroll-button,
+.history-button,
+.composer-icon,
+.mic-control {
+  transition: background 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.topbar-button:hover,
+.camera-enroll-button:hover,
+.history-button:hover,
+.enroll-cancel:hover {
+  transform: translateY(-1px);
+}
+
+::selection {
+  color: var(--navy);
+  background: rgba(255, 107, 91, 0.34);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar-button,
+  .camera-size-button,
+  .camera-enroll-button,
+  .history-button,
+  .composer-icon,
+  .mic-control,
+  .camera-main-button,
+  .composer-send,
+  .enroll-submit,
+  .new-chat-button {
+    transition: none;
+  }
+}
